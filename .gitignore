@@ -10,6 +10,7 @@
 **/wandb
 models/*
 data/*
+recipe/dapo/container/*
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
